@@ -1,0 +1,20 @@
+Model: Skenario4_EfficientNetB0_Aug_best.keras
+Test Loss: 0.3072
+Test Accuracy: 0.8761
+
+              precision    recall  f1-score   support
+
+      glioma       0.91      0.86      0.88       243
+  meningioma       0.85      0.70      0.77       246
+    no_tumor       1.00      0.93      0.96       259
+   pituitary       0.78      1.00      0.88       261
+
+    accuracy                           0.88      1009
+   macro avg       0.88      0.87      0.87      1009
+weighted avg       0.88      0.88      0.87      1009
+
+Confusion Matrix:
+[[209  21   0  13]
+ [ 19 173   1  53]
+ [  2   8 242   7]
+ [  0   1   0 260]]
