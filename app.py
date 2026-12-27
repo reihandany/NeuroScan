@@ -296,7 +296,7 @@ def render_prediction(class_names):
             "dan menampilkan tingkat keyakinannya."
         )
         predict_clicked = st.button(
-            "🔍 Jalankan prediksi",
+            " Jalankan prediksi",
             type="primary",
             width="stretch",
         )
@@ -554,6 +554,66 @@ def main():
             border: 1px solid #e5eaf1;
             border-radius: 14px;
             background: white;
+        }
+        [data-testid="stExpander"] summary,
+        [data-testid="stExpander"] summary p,
+        [data-testid="stExpander"] summary span,
+        [data-testid="stExpander"] summary * {
+            color: #334155 !important;
+            font-weight: 700;
+            opacity: 1 !important;
+        }
+        [data-testid="stExpander"] summary svg {
+            color: #6366f1;
+            fill: #6366f1;
+        }
+        [data-testid="stFileUploader"] label,
+        [data-testid="stFileUploader"] p,
+        [data-testid="stFileUploader"] small,
+        [data-testid="stFileUploader"] span,
+        [data-testid="stFileUploader"] button {
+            color: #334155 !important;
+            opacity: 1 !important;
+        }
+        [data-testid="stFileUploader"] [data-testid="stMarkdownContainer"] p {
+            color: #334155 !important;
+        }
+        [data-testid="stFileUploader"] [data-testid="stMarkdownContainer"] small {
+            color: #64748b !important;
+        }
+        [data-testid="stFileUploader"] [data-testid="baseButton-secondary"] {
+            color: #334155 !important;
+            background: white !important;
+            border: 1px solid #dbe3ee !important;
+        }
+        [data-testid="stCaptionContainer"],
+        [data-testid="stCaptionContainer"] p,
+        .stCaption,
+        .stCaption p,
+        .stMarkdown p,
+        .stMarkdown small {
+            color: #475569 !important;
+        }
+        [data-testid="stHeading"] h1,
+        [data-testid="stHeading"] h2,
+        [data-testid="stHeading"] h3,
+        [data-testid="stHeading"] h4,
+        [data-testid="stHeading"] h5,
+        [data-testid="stHeading"] h6 {
+            color: #16243a !important;
+        }
+        .stMarkdown h1,
+        .stMarkdown h2,
+        .stMarkdown h3,
+        .stMarkdown h4,
+        .stMarkdown h5,
+        .stMarkdown h6 {
+            color: #16243a !important;
+        }
+        .upload-column-copy h4,
+        .upload-column-copy p,
+        .upload-column-copy small {
+            color: #334155 !important;
         }
         [data-testid="stSuccess"] {
             border: 0;
